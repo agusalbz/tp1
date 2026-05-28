@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Alumnos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Registro de alumnos</h1>
+      <p>Completa el formulario para generar la credencial del estudiante.</p>
+
+      <form id="studentForm">
+        <label for="studentName">Nombre completo</label>
+        <input type="text" id="studentName" name="studentName" placeholder="Ej: Juan Pérez" required />
+
+        <label for="specialty">Tecnicatura</label>
+        <select id="specialty" name="specialty" required>
+          <option value="">Selecciona una especialidad</option>
+          <option value="IPP">IPP</option>
+          <option value="EIE">EIE</option>
+          <option value="IP">IP</option>
+          <option value="MMO">MMO</option>
+        </select>
+
+        <button type="submit">Generar credencial</button>
+      </form>
+    </section>
+
+    <section class="credentials-section">
+      <div class="section-header">
+        <h2>Credenciales</h2>
+        <span id="countBadge">0</span>
+      </div>
+      <div id="cardsContainer" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
